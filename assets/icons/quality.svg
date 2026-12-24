@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="128"
+     height="128"
+     viewBox="0 0 128 128"
+     fill="none">
+
+  <defs>
+    <linearGradient id="gold"
+                    x1="0"
+                    y1="0"
+                    x2="1"
+                    y2="1">
+      <stop offset="0%"
+            stop-color="#C6A61B"/>
+      <stop offset="100%"
+            stop-color="#9A7D12"/>
+    </linearGradient>
+
+    <linearGradient id="green"
+                    x1="0"
+                    y1="0"
+                    x2="1"
+                    y2="1">
+      <stop offset="0%"
+            stop-color="#6E431E"/>
+      <stop offset="100%"
+            stop-color="#462810"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Circle -->
+  <circle cx="64"
+          cy="64"
+          r="54"
+          fill="#FBF8F1"
+          stroke="url(#green)"
+          stroke-width="4"/>
+
+  <!-- Shield -->
+  <path d="
+      M64 26
+      L92 36
+      V60
+      C92 82
+      77 98
+      64 104
+      C51 98
+      36 82
+      36 60
+      V36
+      Z"
+      fill="url(#green)"/>
+
+  <!-- Check Circle -->
+  <circle cx="64"
+          cy="61"
+          r="18"
+          fill="url(#gold)"/>
+
+  <!-- Check Mark -->
+  <path d="
+      M56 61
+      L62 67
+      L74 55"
+      stroke="white"
+      stroke-width="5"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+
+  <!-- Decorative Star -->
+  <path d="
+      M64 15
+      L67 21
+      L74 22
+      L69 27
+      L70 34
+      L64 31
+      L58 34
+      L59 27
+      L54 22
+      L61 21
+      Z"
+      fill="url(#gold)"/>
+
+</svg>

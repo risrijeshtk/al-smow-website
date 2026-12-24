@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="128"
+     height="128"
+     viewBox="0 0 128 128"
+     fill="none">
+
+  <defs>
+    <linearGradient id="green"
+                    x1="0"
+                    y1="0"
+                    x2="1"
+                    y2="1">
+      <stop offset="0%"
+            stop-color="#6E431E"/>
+      <stop offset="100%"
+            stop-color="#462810"/>
+    </linearGradient>
+
+    <linearGradient id="gold"
+                    x1="0"
+                    y1="0"
+                    x2="1"
+                    y2="1">
+      <stop offset="0%"
+            stop-color="#C6A61B"/>
+      <stop offset="100%"
+            stop-color="#9A7D12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Circle -->
+  <circle cx="64"
+          cy="64"
+          r="54"
+          fill="#FBF8F1"
+          stroke="url(#green)"
+          stroke-width="4"/>
+
+  <!-- Globe -->
+  <circle cx="64"
+          cy="58"
+          r="24"
+          fill="none"
+          stroke="url(#green)"
+          stroke-width="4"/>
+
+  <!-- Globe Meridians -->
+  <ellipse cx="64"
+           cy="58"
+           rx="10"
+           ry="24"
+           stroke="url(#green)"
+           stroke-width="3"/>
+
+  <path d="M40 58H88"
+        stroke="url(#green)"
+        stroke-width="3"/>
+
+  <path d="M44 48C55 52 73 52 84 48"
+        stroke="url(#green)"
+        stroke-width="3"
+        fill="none"/>
+
+  <path d="M44 68C55 64 73 64 84 68"
+        stroke="url(#green)"
+        stroke-width="3"
+        fill="none"/>
+
+  <!-- Leaf -->
+  <path d="
+      M78 35
+      C92 30 103 35 106 48
+      C94 53 84 52 76 44
+      C74 42 75 38 78 35Z"
+      fill="url(#gold)"/>
+
+  <path d="
+      M80 42
+      C86 44 92 45 99 42"
+      stroke="white"
+      stroke-width="2.5"
+      stroke-linecap="round"/>
+
+  <!-- Location Pins -->
+  <circle cx="48"
+          cy="92"
+          r="8"
+          fill="url(#gold)"/>
+
+  <circle cx="80"
+          cy="92"
+          r="8"
+          fill="url(#gold)"/>
+
+  <!-- Connection Line -->
+  <path d="
+      M48 92
+      Q64 78
+      80 92"
+      stroke="url(#green)"
+      stroke-width="4"
+      stroke-linecap="round"
+      fill="none"/>
+
+  <!-- Center Dot -->
+  <circle cx="64"
+          cy="84"
+          r="5"
+          fill="url(#green)"/>
+
+</svg>

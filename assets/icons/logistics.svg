@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="128"
+     height="128"
+     viewBox="0 0 128 128"
+     fill="none">
+
+  <defs>
+    <linearGradient id="green"
+                    x1="0"
+                    y1="0"
+                    x2="1"
+                    y2="1">
+      <stop offset="0%"
+            stop-color="#6E431E"/>
+      <stop offset="100%"
+            stop-color="#462810"/>
+    </linearGradient>
+
+    <linearGradient id="gold"
+                    x1="0"
+                    y1="0"
+                    x2="1"
+                    y2="1">
+      <stop offset="0%"
+            stop-color="#C6A61B"/>
+      <stop offset="100%"
+            stop-color="#9A7D12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Ring -->
+  <circle cx="64"
+          cy="64"
+          r="54"
+          fill="#FBF8F1"
+          stroke="url(#green)"
+          stroke-width="4"/>
+
+  <!-- Truck Body -->
+  <rect x="24"
+        y="46"
+        width="46"
+        height="26"
+        rx="4"
+        fill="url(#green)"/>
+
+  <!-- Cargo Container -->
+  <rect x="70"
+        y="52"
+        width="22"
+        height="20"
+        rx="3"
+        fill="url(#gold)"/>
+
+  <!-- Cabin -->
+  <path d="
+      M92 56
+      L104 56
+      L108 62
+      L108 72
+      L92 72
+      Z"
+      fill="url(#green)"/>
+
+  <!-- Wheels -->
+  <circle cx="40"
+          cy="82"
+          r="8"
+          fill="#4E2F15"/>
+
+  <circle cx="96"
+          cy="82"
+          r="8"
+          fill="#4E2F15"/>
+
+  <circle cx="40"
+          cy="82"
+          r="3"
+          fill="white"/>
+
+  <circle cx="96"
+          cy="82"
+          r="3"
+          fill="white"/>
+
+  <!-- Motion Lines -->
+  <line x1="18"
+        y1="55"
+        x2="8"
+        y2="55"
+        stroke="url(#gold)"
+        stroke-width="4"
+        stroke-linecap="round"/>
+
+  <line x1="18"
+        y1="64"
+        x2="4"
+        y2="64"
+        stroke="url(#gold)"
+        stroke-width="4"
+        stroke-linecap="round"/>
+
+  <line x1="18"
+        y1="73"
+        x2="10"
+        y2="73"
+        stroke="url(#gold)"
+        stroke-width="4"
+        stroke-linecap="round"/>
+
+  <!-- Location Pin -->
+  <path d="
+      M64 18
+      C56 18 50 24
+      50 32
+      C50 42 64 54
+      64 54
+      C64 54 78 42
+      78 32
+      C78 24 72 18
+      64 18Z"
+      fill="url(#gold)"/>
+
+  <circle cx="64"
+          cy="32"
+          r="6"
+          fill="white"/>
+
+</svg>

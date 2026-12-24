@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="128"
+     height="128"
+     viewBox="0 0 128 128"
+     fill="none">
+
+  <defs>
+    <linearGradient id="green"
+                    x1="0"
+                    y1="0"
+                    x2="1"
+                    y2="1">
+      <stop offset="0%"
+            stop-color="#6E431E"/>
+      <stop offset="100%"
+            stop-color="#462810"/>
+    </linearGradient>
+
+    <linearGradient id="gold"
+                    x1="0"
+                    y1="0"
+                    x2="1"
+                    y2="1">
+      <stop offset="0%"
+            stop-color="#C6A61B"/>
+      <stop offset="100%"
+            stop-color="#9A7D12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Badge -->
+  <circle cx="64"
+          cy="64"
+          r="54"
+          fill="#FBF8F1"
+          stroke="url(#green)"
+          stroke-width="4"/>
+
+  <!-- Left Box -->
+  <rect x="24"
+        y="50"
+        width="26"
+        height="26"
+        rx="3"
+        fill="url(#green)"/>
+
+  <!-- Center Box -->
+  <rect x="51"
+        y="42"
+        width="26"
+        height="26"
+        rx="3"
+        fill="url(#gold)"/>
+
+  <!-- Right Box -->
+  <rect x="78"
+        y="50"
+        width="26"
+        height="26"
+        rx="3"
+        fill="url(#green)"/>
+
+  <!-- Box Details -->
+  <line x1="24"
+        y1="63"
+        x2="50"
+        y2="63"
+        stroke="white"
+        stroke-width="2"/>
+
+  <line x1="51"
+        y1="55"
+        x2="77"
+        y2="55"
+        stroke="white"
+        stroke-width="2"/>
+
+  <line x1="78"
+        y1="63"
+        x2="104"
+        y2="63"
+        stroke="white"
+        stroke-width="2"/>
+
+  <!-- Connection Arrows -->
+  <path d="M40 88H88"
+        stroke="url(#green)"
+        stroke-width="4"
+        stroke-linecap="round"/>
+
+  <path d="M82 82L88 88L82 94"
+        stroke="url(#green)"
+        stroke-width="4"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Partnership Circle -->
+  <circle cx="64"
+          cy="92"
+          r="12"
+          fill="url(#gold)"/>
+
+  <!-- Handshake Symbol -->
+  <path d="
+      M58 92
+      L62 88
+      L66 92
+      L70 88"
+      stroke="white"
+      stroke-width="3"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+
+  <!-- Top Decorative Element -->
+  <path d="
+      M54 24
+      L64 16
+      L74 24"
+      stroke="url(#gold)"
+      stroke-width="4"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+
+  <line x1="64"
+        y1="16"
+        x2="64"
+        y2="30"
+        stroke="url(#gold)"
+        stroke-width="4"
+        stroke-linecap="round"/>
+
+</svg>
